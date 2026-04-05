@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lycée Mohamed Bjaoui 1</title>
+    <style>
+        body {
+            background-color: #0d1b2a;
+            color: white;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #00b4d8;
+            margin-top: 20px;
+            font-size: 2.5rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .box {
+            background-color: #1b263b;
+            padding: 30px;
+            margin: 20px auto;
+            width: 85%;
+            max-width: 600px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>مرحبا بكم</h1>
+
+    <div class="box">
+        <p>مرحبا بكم في موقع ثانوية محمد بجاوي 1</p>
+        <p>هذا موقع تجريبي بسيط تم إنشاؤه باستخدام HTML</p>
+    </div>
+
+</body>
+</html>
